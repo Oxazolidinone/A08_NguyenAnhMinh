@@ -1,0 +1,1 @@
+rows=50 clean=20 excluded=30 revenue_vnd=9,844,400

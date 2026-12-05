@@ -1,0 +1,22 @@
+test_cli_matches_committed_outputs (test_orders_report.TestCli.test_cli_matches_committed_outputs) ... ok
+test_by_customer (test_orders_report.TestRealData.test_by_customer) ... ok
+test_clean_order_ids_unique (test_orders_report.TestRealData.test_clean_order_ids_unique) ... ok
+test_draft_report_figure_is_raw_column_sum (test_orders_report.TestRealData.test_draft_report_figure_is_raw_column_sum) ... ok
+test_every_row_accounted_for_once (test_orders_report.TestRealData.test_every_row_accounted_for_once) ... ok
+test_reason_counts (test_orders_report.TestRealData.test_reason_counts) ... ok
+test_row_numbers_match_file_lines (test_orders_report.TestRealData.test_row_numbers_match_file_lines) ... ok
+test_totals (test_orders_report.TestRealData.test_totals) ... ok
+test_currency (test_orders_report.TestRules.test_currency) ... ok
+test_first_occurrence_kept_even_if_excluded (test_orders_report.TestRules.test_first_occurrence_kept_even_if_excluded) ... ok
+test_non_integer_amount_fails_loudly (test_orders_report.TestRules.test_non_integer_amount_fails_loudly) ... ok
+test_priority_duplicate_before_everything (test_orders_report.TestRules.test_priority_duplicate_before_everything) ... ok
+test_priority_missing_before_currency (test_orders_report.TestRules.test_priority_missing_before_currency) ... ok
+test_priority_negative_before_currency (test_orders_report.TestRules.test_priority_negative_before_currency) ... ok
+test_priority_status_before_amount_and_currency (test_orders_report.TestRules.test_priority_status_before_amount_and_currency) ... ok
+test_usd_conversion (test_orders_report.TestRules.test_usd_conversion) ... ok
+test_zero_amount_is_kept (test_orders_report.TestRules.test_zero_amount_is_kept) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.046s
+
+OK

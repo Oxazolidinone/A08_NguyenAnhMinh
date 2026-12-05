@@ -1,0 +1,19 @@
+test_cases (test_checkout_v1.TestBoundaries.test_cases) ... ok
+test_discount_never_touches_shipping (test_checkout_v1.TestBoundaries.test_discount_never_touches_shipping) ... ok
+test_total_identity (test_checkout_v1.TestBoundaries.test_total_identity) ... ok
+test_json_float_literal_rejected (test_checkout_v1.TestCli.test_json_float_literal_rejected) ... ok
+test_sample_file (test_checkout_v1.TestCli.test_sample_file) ... ok
+test_sample_stdin (test_checkout_v1.TestCli.test_sample_stdin) ... ok
+test_top_level_not_array (test_checkout_v1.TestCli.test_top_level_not_array) ... ok
+test_bad_or_duplicate_id (test_checkout_v1.TestValidation.test_bad_or_duplicate_id) ... ok
+test_empty_array (test_checkout_v1.TestValidation.test_empty_array) ... ok
+test_extra_fields_ignored (test_checkout_v1.TestValidation.test_extra_fields_ignored) ... ok
+test_invalid_shipping (test_checkout_v1.TestValidation.test_invalid_shipping) ... ok
+test_invalid_subtotal (test_checkout_v1.TestValidation.test_invalid_subtotal) ... ok
+test_missing_fields (test_checkout_v1.TestValidation.test_missing_fields) ... ok
+test_one_bad_item_does_not_stop_array (test_checkout_v1.TestValidation.test_one_bad_item_does_not_stop_array) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.138s
+
+OK
